@@ -1,0 +1,95 @@
+.hostel-shell{padding:24px;font-family:Inter, system-ui, Arial;color:var(--text)}
+.hostel-header h2{margin:0 0 6px;color:var(--primary)}
+.hostel-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:18px 0}
+.stat-card{background:rgba(255,255,255,0.65);backdrop-filter:blur(8px);padding:18px;border-radius:14px;box-shadow:var(--shadow);text-align:center;transition:transform .18s ease}
+.stat-card:hover{transform:translateY(-6px)}
+.hostel-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.hostel-nav a{padding:8px 12px;background:linear-gradient(90deg, rgba(75,0,130,0.12), rgba(75,0,130,0.06));border-radius:8px;color:var(--primary);text-decoration:none}
+.hostel-quick{margin-top:18px;display:flex;gap:8px}
+.hostel-quick .btn{background:linear-gradient(90deg,#5a0096,#4B0082);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;border:none}
+.hostel-section{margin-top:12px}
+.hostel-list{margin-top:12px;border-radius:10px;padding:8px;background:rgba(255,255,255,0.7);box-shadow:var(--shadow)}
+.hostel-form{display:flex;flex-wrap:wrap;gap:10px}
+.hostel-form input,.hostel-form select,.hostel-form textarea{padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,0.08);min-width:160px}
+.btn{background:linear-gradient(90deg,#5a0096,#4B0082);color:#fff;padding:8px 12px;border-radius:8px;border:none}
+.hostel-list table{width:100%;border-collapse:collapse}
+.hostel-list th,.hostel-list td{padding:10px;text-align:left;border-bottom:1px solid rgba(0,0,0,0.06)}
+.hostel-list tr:hover{background:linear-gradient(90deg, rgba(75,0,130,0.03), rgba(75,0,130,0.02))}
+.hostel-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+.hostel-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.hostel-overview h2,
+.hostel-facilities h3,
+.hostel-rooms h3 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.facility-list,
+.room-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.facility-list div,
+.room-list div {
+  padding: 16px;
+  border-radius: 20px;
+  background: var(--surface-2);
+}
+
+@media (max-width: 900px) {
+  .hostel-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Form Visibility Fixes for Hostel Management ── */
+.hostel-grid input,
+.hostel-grid select,
+.hostel-grid textarea,
+.hostel-shell input,
+.hostel-shell select,
+.hostel-shell textarea,
+.hostel-section input,
+.hostel-section select,
+.hostel-section textarea,
+.hostel-form input,
+.hostel-form select,
+.hostel-form textarea {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  border: 1px solid rgba(75, 0, 130, 0.2) !important;
+}
+
+.hostel-grid input::placeholder,
+.hostel-grid textarea::placeholder,
+.hostel-shell input::placeholder,
+.hostel-shell textarea::placeholder,
+.hostel-section input::placeholder,
+.hostel-section textarea::placeholder,
+.hostel-form input::placeholder,
+.hostel-form textarea::placeholder {
+  color: #555555 !important;
+  opacity: 1 !important;
+}
+

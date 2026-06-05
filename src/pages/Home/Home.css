@@ -1,0 +1,63 @@
+.student-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+.home-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-card {
+  background: white;
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  padding: 32px;
+  display: grid;
+  gap: 22px;
+}
+
+.hero-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(75, 0, 130, 0.08);
+  color: var(--primary);
+  font-size: 0.95rem;
+}
+
+.hero-card h2 {
+  margin: 0;
+  font-size: clamp(2rem, 2.8vw, 3rem);
+}
+
+.hero-card p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 680px;
+  line-height: 1.8;
+}
+
+.hero-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.hero-highlights div {
+  padding: 18px;
+  border-radius: 20px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 600;
+}
+
+@media (max-width: 1000px) {
+  .student-grid {
+    grid-template-columns: 1fr;
+  }
+}

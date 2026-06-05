@@ -1,0 +1,36 @@
+.footer-shell {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: var(--primary);
+  color: white;
+  border-radius: 24px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.footer-shell h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.footer-shell p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-links a:hover {
+  color: #f4e3ff;
+}

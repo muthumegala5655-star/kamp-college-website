@@ -1,0 +1,44 @@
+.menu-shell {
+  position: relative;
+}
+
+.menu-trigger {
+  border: none;
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+}
+
+.menu-list {
+  position: absolute;
+  top: 58px;
+  right: 0;
+  width: 180px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  z-index: 10;
+}
+
+.menu-list button {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  background: none;
+  text-align: left;
+  color: var(--text);
+  transition: background 0.2s ease;
+}
+
+.menu-list button:hover {
+  background: rgba(75, 0, 130, 0.05);
+}
+
+.menu-logout {
+  color: #8b008b;
+  font-weight: 700;
+}

@@ -1,0 +1,264 @@
+/* ═══════════════════════════════════════════════════════════
+   Contact Page – KAMP College ERP
+   Premium contact hub with form, dept contacts & FAQ
+═══════════════════════════════════════════════════════════ */
+
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 28px;
+  background: #f5f3ff;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+/* ── Page Header ── */
+.contact-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.contact-page-title {
+  margin: 0 0 4px;
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #2d1f5f;
+  letter-spacing: -0.4px;
+}
+.contact-page-sub { margin: 0; font-size: 0.87rem; color: #6b6b9a; }
+
+/* ── Shared ── */
+.contact-section-title {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #2d1f5f;
+}
+.contact-section-sub {
+  margin: 0 0 20px;
+  font-size: 0.82rem;
+  color: #6b6b9a;
+}
+.contact-req { color: #dc2626; }
+
+/* ── Top Row ── */
+.contact-top-row {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+/* Info Panel */
+.contact-info-panel {
+  background: linear-gradient(135deg, #5B0AA8 0%, #3d0672 100%);
+  border-radius: 20px;
+  padding: 28px;
+  color: #fff;
+}
+.contact-info-header { margin-bottom: 22px; }
+.contact-info-panel .contact-section-title { color: #fff; }
+.contact-info-panel .contact-section-sub   { color: rgba(255,255,255,.7); margin-bottom: 0; }
+
+.contact-info-list { display: flex; flex-direction: column; gap: 18px; margin-top: 20px; }
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px;
+  background: rgba(255,255,255,.1);
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,.15);
+}
+.contact-info-icon { font-size: 1.25rem; flex-shrink: 0; margin-top: 2px; }
+.contact-info-body { display: flex; flex-direction: column; gap: 3px; }
+.contact-info-label { font-size: 0.72rem; font-weight: 700; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: 0.6px; }
+.contact-info-line  { font-size: 0.86rem; color: rgba(255,255,255,.9); }
+
+.contact-social-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+.contact-social-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.contact-social-btn:hover { background: rgba(255,255,255,.22); transform: translateY(-1px); }
+
+/* Form Panel */
+.contact-form-panel {
+  background: #fff;
+  border: 1px solid #ede9f8;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(91,10,168,.06);
+}
+
+.contact-form { display: flex; flex-direction: column; gap: 16px; margin-top: 4px; }
+.contact-form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.contact-field { display: flex; flex-direction: column; gap: 6px; }
+.contact-field label {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: #374151;
+}
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e8e3f7;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  color: #1f1f39;
+  background: #f9f7ff;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  resize: vertical;
+}
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: #7c3aed;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(91,10,168,.1);
+}
+.contact-field input::placeholder,
+.contact-field textarea::placeholder { color: #9ca3af; }
+
+.contact-submit-btn {
+  padding: 13px 28px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #5B0AA8, #7c3aed);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(91,10,168,.3);
+  font-family: inherit;
+}
+.contact-submit-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(91,10,168,.4); }
+
+.contact-success {
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(22,163,74,.08);
+  color: #15803d;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid rgba(22,163,74,.2);
+  margin-top: 8px;
+}
+
+/* ── Department Contacts ── */
+.contact-dept-card {
+  background: #fff;
+  border: 1px solid #ede9f8;
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 2px 10px rgba(91,10,168,.06);
+}
+.contact-dept-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 4px;
+}
+.contact-dept-item {
+  padding: 16px;
+  background: #f9f7ff;
+  border: 1px solid #ede9f8;
+  border-radius: 14px;
+  transition: all 0.2s ease;
+}
+.contact-dept-item:hover { box-shadow: 0 4px 14px rgba(91,10,168,.1); background: #f0ebff; }
+.contact-dept-name {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #5B0AA8;
+  margin-bottom: 10px;
+}
+.contact-dept-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.contact-dept-details span {
+  font-size: 0.79rem;
+  color: #4b5563;
+}
+
+/* ── FAQ Accordion ── */
+.contact-faq-card {
+  background: #fff;
+  border: 1px solid #ede9f8;
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 2px 10px rgba(91,10,168,.06);
+}
+.contact-faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.contact-faq-item {
+  border: 1.5px solid #e8e3f7;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+.contact-faq-item.contact-faq-open { border-color: #7c3aed; }
+
+.contact-faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #2d1f5f;
+  text-align: left;
+  transition: background 0.2s ease;
+}
+.contact-faq-question:hover { background: #f5f0ff; }
+.contact-faq-open .contact-faq-question { background: #f0ebff; color: #5B0AA8; }
+.contact-faq-chevron { font-size: 0.75rem; color: #7c3aed; flex-shrink: 0; }
+
+.contact-faq-answer {
+  padding: 0 18px 16px;
+  font-size: 0.87rem;
+  color: #4b5563;
+  line-height: 1.6;
+  border-top: 1px solid #ede9f8;
+  padding-top: 14px;
+  background: #f9f7ff;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+  .contact-top-row { grid-template-columns: 1fr; }
+  .contact-dept-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .contact-content { padding: 16px; gap: 18px; }
+  .contact-form-row-2 { grid-template-columns: 1fr; }
+  .contact-dept-grid { grid-template-columns: 1fr; }
+}
